@@ -1,0 +1,658 @@
+year,gender,team,stage_reached,matches_played,place
+1930,Men,Uruguay,final,4,1
+1930,Men,Argentina,final,5,2
+1930,Men,United States,semi-finals,3,3
+1930,Men,Yugoslavia,semi-finals,3,4
+1930,Men,Belgium,group stage,2,5–13
+1930,Men,Bolivia,group stage,2,5–13
+1930,Men,Brazil,group stage,2,5–13
+1930,Men,Chile,group stage,3,5–13
+1930,Men,France,group stage,3,5–13
+1930,Men,Mexico,group stage,3,5–13
+1930,Men,Paraguay,group stage,2,5–13
+1930,Men,Peru,group stage,2,5–13
+1930,Men,Romania,group stage,2,5–13
+1934,Men,Italy,final,5,1
+1934,Men,Czechoslovakia,final,4,2
+1934,Men,Germany,third-place match,4,3
+1934,Men,Austria,third-place match,4,4
+1934,Men,Hungary,quarter-finals,2,5–8
+1934,Men,Spain,quarter-finals,3,5–8
+1934,Men,Sweden,quarter-finals,2,5–8
+1934,Men,Switzerland,quarter-finals,2,5–8
+1934,Men,Argentina,round of 16,1,9–16
+1934,Men,Belgium,round of 16,1,9–16
+1934,Men,Brazil,round of 16,1,9–16
+1934,Men,Egypt,round of 16,1,9–16
+1934,Men,France,round of 16,1,9–16
+1934,Men,Netherlands,round of 16,1,9–16
+1934,Men,Romania,round of 16,1,9–16
+1934,Men,United States,round of 16,1,9–16
+1938,Men,Italy,final,4,1
+1938,Men,Hungary,final,4,2
+1938,Men,Brazil,third-place match,5,3
+1938,Men,Sweden,third-place match,3,4
+1938,Men,Cuba,quarter-finals,3,5–8
+1938,Men,Czechoslovakia,quarter-finals,3,5–8
+1938,Men,France,quarter-finals,2,5–8
+1938,Men,Switzerland,quarter-finals,3,5–8
+1938,Men,Belgium,round of 16,1,9–15
+1938,Men,Dutch East Indies,round of 16,1,9–15
+1938,Men,Germany,round of 16,2,9–15
+1938,Men,Netherlands,round of 16,1,9–15
+1938,Men,Norway,round of 16,1,9–15
+1938,Men,Poland,round of 16,1,9–15
+1938,Men,Romania,round of 16,2,9–15
+1950,Men,Uruguay,final round,4,1
+1950,Men,Brazil,final round,6,2
+1950,Men,Sweden,final round,5,3
+1950,Men,Spain,final round,6,4
+1950,Men,Bolivia,group stage,1,5–13
+1950,Men,Chile,group stage,3,5–13
+1950,Men,England,group stage,3,5–13
+1950,Men,Italy,group stage,2,5–13
+1950,Men,Mexico,group stage,3,5–13
+1950,Men,Paraguay,group stage,2,5–13
+1950,Men,Switzerland,group stage,3,5–13
+1950,Men,United States,group stage,3,5–13
+1950,Men,Yugoslavia,group stage,3,5–13
+1954,Men,West Germany,final,6,1
+1954,Men,Hungary,final,5,2
+1954,Men,Austria,third-place match,5,3
+1954,Men,Uruguay,third-place match,5,4
+1954,Men,Brazil,quarter-finals,3,5–8
+1954,Men,England,quarter-finals,3,5–8
+1954,Men,Switzerland,quarter-finals,4,5–8
+1954,Men,Yugoslavia,quarter-finals,3,5–8
+1954,Men,Belgium,group stage,2,9–16
+1954,Men,Czechoslovakia,group stage,2,9–16
+1954,Men,France,group stage,2,9–16
+1954,Men,Italy,group stage,3,9–16
+1954,Men,Mexico,group stage,2,9–16
+1954,Men,Scotland,group stage,2,9–16
+1954,Men,South Korea,group stage,2,9–16
+1954,Men,Turkey,group stage,3,9–16
+1958,Men,Brazil,final,6,1
+1958,Men,Sweden,final,6,2
+1958,Men,France,third-place match,6,3
+1958,Men,West Germany,third-place match,6,4
+1958,Men,Northern Ireland,quarter-finals,5,5–8
+1958,Men,Soviet Union,quarter-finals,5,5–8
+1958,Men,Wales,quarter-finals,5,5–8
+1958,Men,Yugoslavia,quarter-finals,4,5–8
+1958,Men,Argentina,group stage,3,9–16
+1958,Men,Austria,group stage,3,9–16
+1958,Men,Czechoslovakia,group stage,4,9–16
+1958,Men,England,group stage,4,9–16
+1958,Men,Hungary,group stage,4,9–16
+1958,Men,Mexico,group stage,3,9–16
+1958,Men,Paraguay,group stage,3,9–16
+1958,Men,Scotland,group stage,3,9–16
+1962,Men,Brazil,final,6,1
+1962,Men,Czechoslovakia,final,6,2
+1962,Men,Chile,third-place match,6,3
+1962,Men,Yugoslavia,third-place match,6,4
+1962,Men,England,quarter-finals,4,5–8
+1962,Men,Hungary,quarter-finals,4,5–8
+1962,Men,Soviet Union,quarter-finals,4,5–8
+1962,Men,West Germany,quarter-finals,4,5–8
+1962,Men,Argentina,group stage,3,9–16
+1962,Men,Bulgaria,group stage,3,9–16
+1962,Men,Colombia,group stage,3,9–16
+1962,Men,Italy,group stage,3,9–16
+1962,Men,Mexico,group stage,3,9–16
+1962,Men,Spain,group stage,3,9–16
+1962,Men,Switzerland,group stage,3,9–16
+1962,Men,Uruguay,group stage,3,9–16
+1966,Men,England,final,6,1
+1966,Men,West Germany,final,6,2
+1966,Men,Portugal,third-place match,6,3
+1966,Men,Soviet Union,third-place match,6,4
+1966,Men,Argentina,quarter-finals,4,5–8
+1966,Men,Hungary,quarter-finals,4,5–8
+1966,Men,North Korea,quarter-finals,4,5–8
+1966,Men,Uruguay,quarter-finals,4,5–8
+1966,Men,Brazil,group stage,3,9–16
+1966,Men,Bulgaria,group stage,3,9–16
+1966,Men,Chile,group stage,3,9–16
+1966,Men,France,group stage,3,9–16
+1966,Men,Italy,group stage,3,9–16
+1966,Men,Mexico,group stage,3,9–16
+1966,Men,Spain,group stage,3,9–16
+1966,Men,Switzerland,group stage,3,9–16
+1970,Men,Brazil,final,6,1
+1970,Men,Italy,final,6,2
+1970,Men,West Germany,third-place match,6,3
+1970,Men,Uruguay,third-place match,6,4
+1970,Men,England,quarter-finals,4,5–8
+1970,Men,Mexico,quarter-finals,4,5–8
+1970,Men,Peru,quarter-finals,4,5–8
+1970,Men,Soviet Union,quarter-finals,4,5–8
+1970,Men,Belgium,group stage,3,9–16
+1970,Men,Bulgaria,group stage,3,9–16
+1970,Men,Czechoslovakia,group stage,3,9–16
+1970,Men,El Salvador,group stage,3,9–16
+1970,Men,Israel,group stage,3,9–16
+1970,Men,Morocco,group stage,3,9–16
+1970,Men,Romania,group stage,3,9–16
+1970,Men,Sweden,group stage,3,9–16
+1974,Men,West Germany,final,7,1
+1974,Men,Netherlands,final,7,2
+1974,Men,Poland,third-place match,7,3
+1974,Men,Brazil,third-place match,7,4
+1974,Men,Argentina,second group stage,6,5–8
+1974,Men,East Germany,second group stage,6,5–8
+1974,Men,Sweden,second group stage,6,5–8
+1974,Men,Yugoslavia,second group stage,6,5–8
+1974,Men,Australia,group stage,3,9–16
+1974,Men,Bulgaria,group stage,3,9–16
+1974,Men,Chile,group stage,3,9–16
+1974,Men,Haiti,group stage,3,9–16
+1974,Men,Italy,group stage,3,9–16
+1974,Men,Scotland,group stage,3,9–16
+1974,Men,Uruguay,group stage,3,9–16
+1974,Men,Zaire,group stage,3,9–16
+1978,Men,Argentina,final,7,1
+1978,Men,Netherlands,final,7,2
+1978,Men,Brazil,third-place match,7,3
+1978,Men,Italy,third-place match,7,4
+1978,Men,Austria,second group stage,6,5–8
+1978,Men,Peru,second group stage,6,5–8
+1978,Men,Poland,second group stage,6,5–8
+1978,Men,West Germany,second group stage,6,5–8
+1978,Men,France,group stage,3,9–16
+1978,Men,Hungary,group stage,3,9–16
+1978,Men,Iran,group stage,3,9–16
+1978,Men,Mexico,group stage,3,9–16
+1978,Men,Scotland,group stage,3,9–16
+1978,Men,Spain,group stage,3,9–16
+1978,Men,Sweden,group stage,3,9–16
+1978,Men,Tunisia,group stage,3,9–16
+1982,Men,Italy,final,7,1
+1982,Men,West Germany,final,7,2
+1982,Men,Poland,third-place match,7,3
+1982,Men,France,third-place match,7,4
+1982,Men,Argentina,second group stage,5,5–12
+1982,Men,Austria,second group stage,5,5–12
+1982,Men,Belgium,second group stage,5,5–12
+1982,Men,Brazil,second group stage,5,5–12
+1982,Men,England,second group stage,5,5–12
+1982,Men,Northern Ireland,second group stage,5,5–12
+1982,Men,Soviet Union,second group stage,5,5–12
+1982,Men,Spain,second group stage,5,5–12
+1982,Men,Algeria,group stage,3,13–24
+1982,Men,Cameroon,group stage,3,13–24
+1982,Men,Chile,group stage,3,13–24
+1982,Men,Czechoslovakia,group stage,3,13–24
+1982,Men,El Salvador,group stage,3,13–24
+1982,Men,Honduras,group stage,3,13–24
+1982,Men,Hungary,group stage,3,13–24
+1982,Men,Kuwait,group stage,3,13–24
+1982,Men,New Zealand,group stage,3,13–24
+1982,Men,Peru,group stage,3,13–24
+1982,Men,Scotland,group stage,3,13–24
+1982,Men,Yugoslavia,group stage,3,13–24
+1986,Men,Argentina,final,7,1
+1986,Men,West Germany,final,7,2
+1986,Men,France,third-place match,7,3
+1986,Men,Belgium,third-place match,7,4
+1986,Men,Brazil,quarter-finals,5,5–8
+1986,Men,England,quarter-finals,5,5–8
+1986,Men,Mexico,quarter-finals,5,5–8
+1986,Men,Spain,quarter-finals,5,5–8
+1986,Men,Bulgaria,round of 16,4,9–16
+1986,Men,Denmark,round of 16,4,9–16
+1986,Men,Italy,round of 16,4,9–16
+1986,Men,Morocco,round of 16,4,9–16
+1986,Men,Paraguay,round of 16,4,9–16
+1986,Men,Poland,round of 16,4,9–16
+1986,Men,Soviet Union,round of 16,4,9–16
+1986,Men,Uruguay,round of 16,4,9–16
+1986,Men,Algeria,group stage,3,17–24
+1986,Men,Canada,group stage,3,17–24
+1986,Men,Hungary,group stage,3,17–24
+1986,Men,Iraq,group stage,3,17–24
+1986,Men,Northern Ireland,group stage,3,17–24
+1986,Men,Portugal,group stage,3,17–24
+1986,Men,Scotland,group stage,3,17–24
+1986,Men,South Korea,group stage,3,17–24
+1990,Men,West Germany,final,7,1
+1990,Men,Argentina,final,7,2
+1990,Men,Italy,third-place match,7,3
+1990,Men,England,third-place match,7,4
+1990,Men,Cameroon,quarter-finals,5,5–8
+1990,Men,Czechoslovakia,quarter-finals,5,5–8
+1990,Men,Republic of Ireland,quarter-finals,5,5–8
+1990,Men,Yugoslavia,quarter-finals,5,5–8
+1990,Men,Belgium,round of 16,4,9–16
+1990,Men,Brazil,round of 16,4,9–16
+1990,Men,Colombia,round of 16,4,9–16
+1990,Men,Costa Rica,round of 16,4,9–16
+1990,Men,Netherlands,round of 16,4,9–16
+1990,Men,Romania,round of 16,4,9–16
+1990,Men,Spain,round of 16,4,9–16
+1990,Men,Uruguay,round of 16,4,9–16
+1990,Men,Austria,group stage,3,17–24
+1990,Men,Egypt,group stage,3,17–24
+1990,Men,Scotland,group stage,3,17–24
+1990,Men,South Korea,group stage,3,17–24
+1990,Men,Soviet Union,group stage,3,17–24
+1990,Men,Sweden,group stage,3,17–24
+1990,Men,United Arab Emirates,group stage,3,17–24
+1990,Men,United States,group stage,3,17–24
+1994,Men,Brazil,final,7,1
+1994,Men,Italy,final,7,2
+1994,Men,Sweden,third-place match,7,3
+1994,Men,Bulgaria,third-place match,7,4
+1994,Men,Germany,quarter-finals,5,5–8
+1994,Men,Netherlands,quarter-finals,5,5–8
+1994,Men,Romania,quarter-finals,5,5–8
+1994,Men,Spain,quarter-finals,5,5–8
+1994,Men,Argentina,round of 16,4,9–16
+1994,Men,Belgium,round of 16,4,9–16
+1994,Men,Mexico,round of 16,4,9–16
+1994,Men,Nigeria,round of 16,4,9–16
+1994,Men,Republic of Ireland,round of 16,4,9–16
+1994,Men,Saudi Arabia,round of 16,4,9–16
+1994,Men,Switzerland,round of 16,4,9–16
+1994,Men,United States,round of 16,4,9–16
+1994,Men,Bolivia,group stage,3,17–24
+1994,Men,Cameroon,group stage,3,17–24
+1994,Men,Colombia,group stage,3,17–24
+1994,Men,Greece,group stage,3,17–24
+1994,Men,Morocco,group stage,3,17–24
+1994,Men,Norway,group stage,3,17–24
+1994,Men,Russia,group stage,3,17–24
+1994,Men,South Korea,group stage,3,17–24
+1998,Men,France,final,7,1
+1998,Men,Brazil,final,7,2
+1998,Men,Croatia,third-place match,7,3
+1998,Men,Netherlands,third-place match,7,4
+1998,Men,Argentina,quarter-finals,5,5–8
+1998,Men,Denmark,quarter-finals,5,5–8
+1998,Men,Germany,quarter-finals,5,5–8
+1998,Men,Italy,quarter-finals,5,5–8
+1998,Men,Chile,round of 16,4,9–16
+1998,Men,England,round of 16,4,9–16
+1998,Men,Mexico,round of 16,4,9–16
+1998,Men,Nigeria,round of 16,4,9–16
+1998,Men,Norway,round of 16,4,9–16
+1998,Men,Paraguay,round of 16,4,9–16
+1998,Men,Romania,round of 16,4,9–16
+1998,Men,Yugoslavia,round of 16,4,9–16
+1998,Men,Austria,group stage,3,17–32
+1998,Men,Belgium,group stage,3,17–32
+1998,Men,Bulgaria,group stage,3,17–32
+1998,Men,Cameroon,group stage,3,17–32
+1998,Men,Colombia,group stage,3,17–32
+1998,Men,Iran,group stage,3,17–32
+1998,Men,Jamaica,group stage,3,17–32
+1998,Men,Japan,group stage,3,17–32
+1998,Men,Morocco,group stage,3,17–32
+1998,Men,Saudi Arabia,group stage,3,17–32
+1998,Men,Scotland,group stage,3,17–32
+1998,Men,South Africa,group stage,3,17–32
+1998,Men,South Korea,group stage,3,17–32
+1998,Men,Spain,group stage,3,17–32
+1998,Men,Tunisia,group stage,3,17–32
+1998,Men,United States,group stage,3,17–32
+2002,Men,Brazil,final,7,1
+2002,Men,Germany,final,7,2
+2002,Men,Turkey,third-place match,7,3
+2002,Men,South Korea,third-place match,7,4
+2002,Men,England,quarter-finals,5,5–8
+2002,Men,Senegal,quarter-finals,5,5–8
+2002,Men,Spain,quarter-finals,5,5–8
+2002,Men,United States,quarter-finals,5,5–8
+2002,Men,Belgium,round of 16,4,9–16
+2002,Men,Denmark,round of 16,4,9–16
+2002,Men,Italy,round of 16,4,9–16
+2002,Men,Japan,round of 16,4,9–16
+2002,Men,Mexico,round of 16,4,9–16
+2002,Men,Paraguay,round of 16,4,9–16
+2002,Men,Republic of Ireland,round of 16,4,9–16
+2002,Men,Sweden,round of 16,4,9–16
+2002,Men,Argentina,group stage,3,17–32
+2002,Men,Cameroon,group stage,3,17–32
+2002,Men,China,group stage,3,17–32
+2002,Men,Costa Rica,group stage,3,17–32
+2002,Men,Croatia,group stage,3,17–32
+2002,Men,Ecuador,group stage,3,17–32
+2002,Men,France,group stage,3,17–32
+2002,Men,Nigeria,group stage,3,17–32
+2002,Men,Poland,group stage,3,17–32
+2002,Men,Portugal,group stage,3,17–32
+2002,Men,Russia,group stage,3,17–32
+2002,Men,Saudi Arabia,group stage,3,17–32
+2002,Men,Slovenia,group stage,3,17–32
+2002,Men,South Africa,group stage,3,17–32
+2002,Men,Tunisia,group stage,3,17–32
+2002,Men,Uruguay,group stage,3,17–32
+2006,Men,Italy,final,7,1
+2006,Men,France,final,7,2
+2006,Men,Germany,third-place match,7,3
+2006,Men,Portugal,third-place match,7,4
+2006,Men,Argentina,quarter-finals,5,5–8
+2006,Men,Brazil,quarter-finals,5,5–8
+2006,Men,England,quarter-finals,5,5–8
+2006,Men,Ukraine,quarter-finals,5,5–8
+2006,Men,Australia,round of 16,4,9–16
+2006,Men,Ecuador,round of 16,4,9–16
+2006,Men,Ghana,round of 16,4,9–16
+2006,Men,Mexico,round of 16,4,9–16
+2006,Men,Netherlands,round of 16,4,9–16
+2006,Men,Spain,round of 16,4,9–16
+2006,Men,Sweden,round of 16,4,9–16
+2006,Men,Switzerland,round of 16,4,9–16
+2006,Men,Angola,group stage,3,17–32
+2006,Men,Costa Rica,group stage,3,17–32
+2006,Men,Croatia,group stage,3,17–32
+2006,Men,Czech Republic,group stage,3,17–32
+2006,Men,Iran,group stage,3,17–32
+2006,Men,Ivory Coast,group stage,3,17–32
+2006,Men,Japan,group stage,3,17–32
+2006,Men,Paraguay,group stage,3,17–32
+2006,Men,Poland,group stage,3,17–32
+2006,Men,Saudi Arabia,group stage,3,17–32
+2006,Men,Serbia and Montenegro,group stage,3,17–32
+2006,Men,South Korea,group stage,3,17–32
+2006,Men,Togo,group stage,3,17–32
+2006,Men,Trinidad and Tobago,group stage,3,17–32
+2006,Men,Tunisia,group stage,3,17–32
+2006,Men,United States,group stage,3,17–32
+2010,Men,Spain,final,7,1
+2010,Men,Netherlands,final,7,2
+2010,Men,Germany,third-place match,7,3
+2010,Men,Uruguay,third-place match,7,4
+2010,Men,Argentina,quarter-finals,5,5–8
+2010,Men,Brazil,quarter-finals,5,5–8
+2010,Men,Ghana,quarter-finals,5,5–8
+2010,Men,Paraguay,quarter-finals,5,5–8
+2010,Men,Chile,round of 16,4,9–16
+2010,Men,England,round of 16,4,9–16
+2010,Men,Japan,round of 16,4,9–16
+2010,Men,Mexico,round of 16,4,9–16
+2010,Men,Portugal,round of 16,4,9–16
+2010,Men,Slovakia,round of 16,4,9–16
+2010,Men,South Korea,round of 16,4,9–16
+2010,Men,United States,round of 16,4,9–16
+2010,Men,Algeria,group stage,3,17–32
+2010,Men,Australia,group stage,3,17–32
+2010,Men,Cameroon,group stage,3,17–32
+2010,Men,Denmark,group stage,3,17–32
+2010,Men,France,group stage,3,17–32
+2010,Men,Greece,group stage,3,17–32
+2010,Men,Honduras,group stage,3,17–32
+2010,Men,Italy,group stage,3,17–32
+2010,Men,Ivory Coast,group stage,3,17–32
+2010,Men,New Zealand,group stage,3,17–32
+2010,Men,Nigeria,group stage,3,17–32
+2010,Men,North Korea,group stage,3,17–32
+2010,Men,Serbia,group stage,3,17–32
+2010,Men,Slovenia,group stage,3,17–32
+2010,Men,South Africa,group stage,3,17–32
+2010,Men,Switzerland,group stage,3,17–32
+2014,Men,Germany,final,7,1
+2014,Men,Argentina,final,7,2
+2014,Men,Netherlands,third-place match,7,3
+2014,Men,Brazil,third-place match,7,4
+2014,Men,Belgium,quarter-finals,5,5–8
+2014,Men,Colombia,quarter-finals,5,5–8
+2014,Men,Costa Rica,quarter-finals,5,5–8
+2014,Men,France,quarter-finals,5,5–8
+2014,Men,Algeria,round of 16,4,9–16
+2014,Men,Chile,round of 16,4,9–16
+2014,Men,Greece,round of 16,4,9–16
+2014,Men,Mexico,round of 16,4,9–16
+2014,Men,Nigeria,round of 16,4,9–16
+2014,Men,Switzerland,round of 16,4,9–16
+2014,Men,United States,round of 16,4,9–16
+2014,Men,Uruguay,round of 16,4,9–16
+2014,Men,Australia,group stage,3,17–32
+2014,Men,Bosnia and Herzegovina,group stage,3,17–32
+2014,Men,Cameroon,group stage,3,17–32
+2014,Men,Croatia,group stage,3,17–32
+2014,Men,Ecuador,group stage,3,17–32
+2014,Men,England,group stage,3,17–32
+2014,Men,Ghana,group stage,3,17–32
+2014,Men,Honduras,group stage,3,17–32
+2014,Men,Iran,group stage,3,17–32
+2014,Men,Italy,group stage,3,17–32
+2014,Men,Ivory Coast,group stage,3,17–32
+2014,Men,Japan,group stage,3,17–32
+2014,Men,Portugal,group stage,3,17–32
+2014,Men,Russia,group stage,3,17–32
+2014,Men,South Korea,group stage,3,17–32
+2014,Men,Spain,group stage,3,17–32
+2018,Men,France,final,7,1
+2018,Men,Croatia,final,7,2
+2018,Men,Belgium,third-place match,7,3
+2018,Men,England,third-place match,7,4
+2018,Men,Brazil,quarter-finals,5,5–8
+2018,Men,Russia,quarter-finals,5,5–8
+2018,Men,Sweden,quarter-finals,5,5–8
+2018,Men,Uruguay,quarter-finals,5,5–8
+2018,Men,Argentina,round of 16,4,9–16
+2018,Men,Colombia,round of 16,4,9–16
+2018,Men,Denmark,round of 16,4,9–16
+2018,Men,Japan,round of 16,4,9–16
+2018,Men,Mexico,round of 16,4,9–16
+2018,Men,Portugal,round of 16,4,9–16
+2018,Men,Spain,round of 16,4,9–16
+2018,Men,Switzerland,round of 16,4,9–16
+2018,Men,Australia,group stage,3,17–32
+2018,Men,Costa Rica,group stage,3,17–32
+2018,Men,Egypt,group stage,3,17–32
+2018,Men,Germany,group stage,3,17–32
+2018,Men,Iceland,group stage,3,17–32
+2018,Men,Iran,group stage,3,17–32
+2018,Men,Morocco,group stage,3,17–32
+2018,Men,Nigeria,group stage,3,17–32
+2018,Men,Panama,group stage,3,17–32
+2018,Men,Peru,group stage,3,17–32
+2018,Men,Poland,group stage,3,17–32
+2018,Men,Saudi Arabia,group stage,3,17–32
+2018,Men,Senegal,group stage,3,17–32
+2018,Men,Serbia,group stage,3,17–32
+2018,Men,South Korea,group stage,3,17–32
+2018,Men,Tunisia,group stage,3,17–32
+2022,Men,Argentina,final,7,1
+2022,Men,France,final,7,2
+2022,Men,Croatia,third-place match,7,3
+2022,Men,Morocco,third-place match,7,4
+2022,Men,Brazil,quarter-finals,5,5–8
+2022,Men,England,quarter-finals,5,5–8
+2022,Men,Netherlands,quarter-finals,5,5–8
+2022,Men,Portugal,quarter-finals,5,5–8
+2022,Men,Australia,round of 16,4,9–16
+2022,Men,Japan,round of 16,4,9–16
+2022,Men,Poland,round of 16,4,9–16
+2022,Men,Senegal,round of 16,4,9–16
+2022,Men,South Korea,round of 16,4,9–16
+2022,Men,Spain,round of 16,4,9–16
+2022,Men,Switzerland,round of 16,4,9–16
+2022,Men,United States,round of 16,4,9–16
+2022,Men,Belgium,group stage,3,17–32
+2022,Men,Cameroon,group stage,3,17–32
+2022,Men,Canada,group stage,3,17–32
+2022,Men,Costa Rica,group stage,3,17–32
+2022,Men,Denmark,group stage,3,17–32
+2022,Men,Ecuador,group stage,3,17–32
+2022,Men,Germany,group stage,3,17–32
+2022,Men,Ghana,group stage,3,17–32
+2022,Men,Iran,group stage,3,17–32
+2022,Men,Mexico,group stage,3,17–32
+2022,Men,Qatar,group stage,3,17–32
+2022,Men,Saudi Arabia,group stage,3,17–32
+2022,Men,Serbia,group stage,3,17–32
+2022,Men,Tunisia,group stage,3,17–32
+2022,Men,Uruguay,group stage,3,17–32
+2022,Men,Wales,group stage,3,17–32
+1991,Women,United States,final,6,1
+1991,Women,Norway,final,6,2
+1991,Women,Sweden,third-place match,6,3
+1991,Women,Germany,third-place match,6,4
+1991,Women,China,quarter-finals,4,5–8
+1991,Women,Chinese Taipei,quarter-finals,4,5–8
+1991,Women,Denmark,quarter-finals,4,5–8
+1991,Women,Italy,quarter-finals,4,5–8
+1991,Women,Brazil,group stage,3,9–12
+1991,Women,Japan,group stage,3,9–12
+1991,Women,New Zealand,group stage,3,9–12
+1991,Women,Nigeria,group stage,3,9–12
+1995,Women,Norway,final,6,1
+1995,Women,Germany,final,6,2
+1995,Women,United States,third-place match,6,3
+1995,Women,China,third-place match,6,4
+1995,Women,Denmark,quarter-finals,4,5–8
+1995,Women,England,quarter-finals,4,5–8
+1995,Women,Japan,quarter-finals,4,5–8
+1995,Women,Sweden,quarter-finals,4,5–8
+1995,Women,Australia,group stage,3,9–12
+1995,Women,Brazil,group stage,3,9–12
+1995,Women,Canada,group stage,3,9–12
+1995,Women,Nigeria,group stage,3,9–12
+1999,Women,United States,final,6,1
+1999,Women,China,final,6,2
+1999,Women,Brazil,third-place match,6,3
+1999,Women,Norway,third-place match,6,4
+1999,Women,Germany,quarter-finals,4,5–8
+1999,Women,Nigeria,quarter-finals,4,5–8
+1999,Women,Russia,quarter-finals,4,5–8
+1999,Women,Sweden,quarter-finals,4,5–8
+1999,Women,Australia,group stage,3,9–16
+1999,Women,Canada,group stage,3,9–16
+1999,Women,Denmark,group stage,3,9–16
+1999,Women,Ghana,group stage,3,9–16
+1999,Women,Italy,group stage,3,9–16
+1999,Women,Japan,group stage,3,9–16
+1999,Women,Mexico,group stage,3,9–16
+1999,Women,North Korea,group stage,3,9–16
+2003,Women,Germany,final,6,1
+2003,Women,Sweden,final,6,2
+2003,Women,United States,third-place match,6,3
+2003,Women,Canada,third-place match,6,4
+2003,Women,Brazil,quarter-finals,4,5–8
+2003,Women,China,quarter-finals,4,5–8
+2003,Women,Norway,quarter-finals,4,5–8
+2003,Women,Russia,quarter-finals,4,5–8
+2003,Women,Argentina,group stage,3,9–16
+2003,Women,Australia,group stage,3,9–16
+2003,Women,France,group stage,3,9–16
+2003,Women,Ghana,group stage,3,9–16
+2003,Women,Japan,group stage,3,9–16
+2003,Women,Nigeria,group stage,3,9–16
+2003,Women,North Korea,group stage,3,9–16
+2003,Women,South Korea,group stage,3,9–16
+2007,Women,Germany,final,6,1
+2007,Women,Brazil,final,6,2
+2007,Women,United States,third-place match,6,3
+2007,Women,Norway,third-place match,6,4
+2007,Women,Australia,quarter-finals,4,5–8
+2007,Women,China,quarter-finals,4,5–8
+2007,Women,England,quarter-finals,4,5–8
+2007,Women,North Korea,quarter-finals,4,5–8
+2007,Women,Argentina,group stage,3,9–16
+2007,Women,Canada,group stage,3,9–16
+2007,Women,Denmark,group stage,3,9–16
+2007,Women,Ghana,group stage,3,9–16
+2007,Women,Japan,group stage,3,9–16
+2007,Women,New Zealand,group stage,3,9–16
+2007,Women,Nigeria,group stage,3,9–16
+2007,Women,Sweden,group stage,3,9–16
+2011,Women,Japan,final,6,1
+2011,Women,United States,final,6,2
+2011,Women,Sweden,third-place match,6,3
+2011,Women,France,third-place match,6,4
+2011,Women,Australia,quarter-finals,4,5–8
+2011,Women,Brazil,quarter-finals,4,5–8
+2011,Women,England,quarter-finals,4,5–8
+2011,Women,Germany,quarter-finals,4,5–8
+2011,Women,Canada,group stage,3,9–16
+2011,Women,Colombia,group stage,3,9–16
+2011,Women,Equatorial Guinea,group stage,3,9–16
+2011,Women,Mexico,group stage,3,9–16
+2011,Women,New Zealand,group stage,3,9–16
+2011,Women,Nigeria,group stage,3,9–16
+2011,Women,North Korea,group stage,3,9–16
+2011,Women,Norway,group stage,3,9–16
+2015,Women,United States,final,7,1
+2015,Women,Japan,final,7,2
+2015,Women,England,third-place match,7,3
+2015,Women,Germany,third-place match,7,4
+2015,Women,Australia,quarter-finals,5,5–8
+2015,Women,Canada,quarter-finals,5,5–8
+2015,Women,China,quarter-finals,5,5–8
+2015,Women,France,quarter-finals,5,5–8
+2015,Women,Brazil,round of 16,4,9–16
+2015,Women,Cameroon,round of 16,4,9–16
+2015,Women,Colombia,round of 16,4,9–16
+2015,Women,Netherlands,round of 16,4,9–16
+2015,Women,Norway,round of 16,4,9–16
+2015,Women,South Korea,round of 16,4,9–16
+2015,Women,Sweden,round of 16,4,9–16
+2015,Women,Switzerland,round of 16,4,9–16
+2015,Women,Costa Rica,group stage,3,17–24
+2015,Women,Ecuador,group stage,3,17–24
+2015,Women,Ivory Coast,group stage,3,17–24
+2015,Women,Mexico,group stage,3,17–24
+2015,Women,New Zealand,group stage,3,17–24
+2015,Women,Nigeria,group stage,3,17–24
+2015,Women,Spain,group stage,3,17–24
+2015,Women,Thailand,group stage,3,17–24
+2019,Women,United States,final,7,1
+2019,Women,Netherlands,final,7,2
+2019,Women,Sweden,third-place match,7,3
+2019,Women,England,third-place match,7,4
+2019,Women,France,quarter-finals,5,5–8
+2019,Women,Germany,quarter-finals,5,5–8
+2019,Women,Italy,quarter-finals,5,5–8
+2019,Women,Norway,quarter-finals,5,5–8
+2019,Women,Australia,round of 16,4,9–16
+2019,Women,Brazil,round of 16,4,9–16
+2019,Women,Cameroon,round of 16,4,9–16
+2019,Women,Canada,round of 16,4,9–16
+2019,Women,China,round of 16,4,9–16
+2019,Women,Japan,round of 16,4,9–16
+2019,Women,Nigeria,round of 16,4,9–16
+2019,Women,Spain,round of 16,4,9–16
+2019,Women,Argentina,group stage,3,17–24
+2019,Women,Chile,group stage,3,17–24
+2019,Women,Jamaica,group stage,3,17–24
+2019,Women,New Zealand,group stage,3,17–24
+2019,Women,Scotland,group stage,3,17–24
+2019,Women,South Africa,group stage,3,17–24
+2019,Women,South Korea,group stage,3,17–24
+2019,Women,Thailand,group stage,3,17–24
+2023,Women,Spain,final,7,1
+2023,Women,England,final,7,2
+2023,Women,Sweden,third-place match,7,3
+2023,Women,Australia,third-place match,7,4
+2023,Women,Netherlands,quarter-finals,5,5–8
+2023,Women,Japan,quarter-finals,5,5–8
+2023,Women,France,quarter-finals,5,5–8
+2023,Women,Colombia,quarter-finals,5,5–8
+2023,Women,Switzerland,round of 16,4,9–16
+2023,Women,Norway,round of 16,4,9–16
+2023,Women,South Africa,round of 16,4,9–16
+2023,Women,United States,round of 16,4,9–16
+2023,Women,Nigeria,round of 16,4,9–16
+2023,Women,Denmark,round of 16,4,9–16
+2023,Women,Jamaica,round of 16,4,9–16
+2023,Women,Morocco,round of 16,4,9–16
+2023,Women,New Zealand,group stage,3,17–32
+2023,Women,Philippines,group stage,3,17–32
+2023,Women,Canada,group stage,3,17–32
+2023,Women,Republic of Ireland,group stage,3,17–32
+2023,Women,Costa Rica,group stage,3,17–32
+2023,Women,Zambia,group stage,3,17–32
+2023,Women,China,group stage,3,17–32
+2023,Women,Haiti,group stage,3,17–32
+2023,Women,Portugal,group stage,3,17–32
+2023,Women,Vietnam,group stage,3,17–32
+2023,Women,Brazil,group stage,3,17–32
+2023,Women,Panama,group stage,3,17–32
+2023,Women,Italy,group stage,3,17–32
+2023,Women,Argentina,group stage,3,17–32
+2023,Women,Germany,group stage,3,17–32
+2023,Women,South Korea,group stage,3,17–32
