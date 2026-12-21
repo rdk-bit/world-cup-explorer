@@ -31,3 +31,7 @@ Run the cells from top to bottom. Geocoding needs an internet connection.
 - `data/teams.csv`: 657 team appearances with stage reached, matches played and finishing place. The place is exact for the top four; for other teams it is the range of places shared by everyone knocked out at the same stage (e.g. `5–8` for quarter-finalists)
 
 Team results for 1930–2022 are derived from the [Fjelstul World Cup Database](https://github.com/jfjelstul/worldcup) (CC BY-SA 4.0). The 2023 Women's World Cup results were added separately.
+
+
+<img width="862" height="397" alt="image" src="https://github.com/user-attachments/assets/0ffb484f-5b85-46ef-90ac-306d8f8296cc" />
+
